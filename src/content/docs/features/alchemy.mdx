@@ -1,0 +1,90 @@
+---
+title: "⚗️ Alchemy"
+description: "Tutorial on how to craft custom potions with custom effects"
+lastUpdated: 2026-12-09
+---
+
+import CenteredImage from "@/components/CenteredImage.astro";
+import theBrewingProject from "@/assets/thebrewingproject.png"
+import recipeFragment from "@/assets/recipe_fragment.gif"
+import recipesGUI from "@/assets/recipesGUI.png"
+import cookingMixing from "@/assets/cooking_mixing.webp"
+import distilling from "@/assets/distilling.webp"
+import barrelSmall from "@/assets/barrel_small.webp"
+import barrelLarge from "@/assets/barrel_large.webp"
+import garden from "@/assets/garden.png"
+
+Discover hidden alchemy recipe fragments scattered across the different worlds. Experiment until you
+get it right and discover unique effects. Become a spider and climb walls and webs, reincarnate the
+dead to aid you, rewind time itself, enter into a pact with an omen, or bind the fury of the storm.
+
+<CenteredImage src={theBrewingProject} alt="TheBrewingProject" tailwind="w-160" />
+
+### Recipe Fragments
+
+Recipe fragments you find can be flawed in many ways, but you can put them together to reveal<br />
+more information about a recipe, until it is fully complete. Merge them in any crafting grid.
+
+<CenteredImage src={recipeFragment} alt="Recipe Fragment" tailwind="w-160" />
+
+### Recipe Book
+
+A recipe book can be obtained either by visiting `/brewing` and talking to Brewmaster Isa (NPC), or by
+crafting it from a book and a paper. A recipe book can store, categorize, and merge recipe fragments.
+If you lose your recipe book, you can get yourself a new one and all your recipes will still be there.
+
+<CenteredImage src={recipesGUI} alt="Recipes GUI" tailwind="w-160" />
+
+You can merge recipe fragments into your recipe book via drag and drop, or by combining the recipe
+book with one or more recipe fragments in a crafting grid. Merges that wouldn't add any new
+information are refused, so you don't waste any recipe fragments.
+
+## Brewing
+
+Recipe fragments may list any number of steps in any order. Follow them as closely as possible for the best results.
+When the recipe fragment you're following is partially fragmented, you will have to guess and experiment until you get it right.
+Your recipe book can show you what steps you took previously and what you ended up with as a result of them.
+It always shows you the best result you ever got.
+
+### Cooking and Mixing
+
+The steps `cook` and `mix` both use a cauldron that can be filled with `water`, `lava`, `snow`, or another `brew`.
+The only difference between cooking and mixing is whether you have a heat source below the cauldron. Right-click a
+filled cauldron with ingredients to start brewing, then right-click it with a clock at will to see how long it has
+been brewing. Finally, use 3 glass bottles on it to finish this step.
+
+<CenteredImage src={cookingMixing} alt="Cooking and Mixing" tailwind="w-160" />
+
+### Distilling
+
+For the `distill` step you will need a distillery. You can build one from 3 Decorated Pots and 3 Bamboo Fences as shown
+in the image below. Right-click one of the input pots to open its input menu, and insert brews to queue them. Once they
+are distilled, you can withdraw them on the other side. Depending on the recipe you are following,
+you may have to do this cycle multiple times.
+
+<CenteredImage src={distilling} alt="Distilling" tailwind="w-160" />
+
+### Aging
+
+You can `age` a brew in one of two types of barrels. A small barrel can hold 9 brews, a large one can hold 27. Build
+them as shown by the images below. The sign is required and has to be built last, but the barrel keyword is not required.
+Some recipes require the barrel they are made in to be made of a specific kind of wood or cut copper.
+Aging years are Minecraft days, so 20 real-world minutes.
+
+<CenteredImage src={barrelSmall} alt="Small Barrel" tailwind="w-160" />
+<CenteredImage src={barrelLarge} alt="Large Barrel" tailwind="w-160" />
+
+### Sealing
+
+Once your brew is done, you can seal it to lock its progress and strip away information that could otherwise reveal
+what steps were taken to make it. Hold the brew you want to seal in your mainhand and a paper in your offhand, then
+right-click a crafting table while sneaking to seal. If the paper is named, the brew will bre branded with whatever
+you named it. The paper is always consumed.
+
+### Garden
+
+Some recipes require fruits that don't normally exist in Minecraft. To obtain them, break grass until you find
+special seeds and grow them into custom trees. Right-click ripe fruits with Shears to harvest.
+These custom plants will regrow their fruits after some time, unless you damage them too much.
+
+<CenteredImage src={garden} alt="Garden" tailwind="w-160" />
